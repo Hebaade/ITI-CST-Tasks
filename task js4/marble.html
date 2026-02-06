@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="imgs/marble1.jpg" alt="marble" class="marble" onmouseover="stopm()" onmouseout="startm()">
+    <img src="imgs/marble1.jpg" alt="marble" class="marble" onmouseover="stopm()" onmouseout="startm()">
+    <img src="imgs/marble1.jpg" alt="marble" class="marble" onmouseover="stopm()" onmouseout="startm()">
+    <img src="imgs/marble1.jpg" alt="marble" class="marble" onmouseover="stopm()" onmouseout="startm()">
+    <img src="imgs/marble1.jpg" alt="marble" class="marble" onmouseover="stopm()" onmouseout="startm()">
+</body>
+<script>
+const marbles = document.querySelectorAll('.marble');
+let current = 0;
+let interval=0;
+function startm() {
+    interval=setInterval(() => {
+        for (let i = 0; i < marbles.length; i++) {
+            marbles[i].src = 'imgs/marble1.jpg';
+        }
+        marbles[current].src = 'imgs/marble3.jpg';
+        current = (current + 1) % marbles.length;
+    }, 1000);
+}
+startm();
+
+function stopm() {
+    clearInterval(interval);
+}
+</script>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Memory Game</h1>
+    <div class="gameDiv">
+        <img src="memory Game/Moon.gif" alt="img-game" id="1" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="2" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="5" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="3" onclick="imgClicked(this)">
+        <br>
+        <img src="memory Game/Moon.gif" alt="img-game" id="4" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="5" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="6" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="1" onclick="imgClicked(this)">
+        <br>
+        <img src="memory Game/Moon.gif" alt="img-game" id="2" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="3" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="4" onclick="imgClicked(this)">
+        <img src="memory Game/Moon.gif" alt="img-game" id="6" onclick="imgClicked(this)">
+    </div>
+    <script>
+        let imgs = document.getElementsByTagName("img");
+        console.log(imgs);
+        let firstImg = null;
+        let secondImg = null;
+        let lock = false;
+        let matchedCount=0;
+        function imgClicked(img) {
+            if (lock || img === firstImg ) {
+                return;
+            }
+            console.log(img);
+            img.src = "memory Game/" + img.id + ".gif";
+            if (!firstImg) {
+                firstImg = img;
+            }
+            else if (!secondImg && img !== firstImg) {
+                secondImg = img;
+                lock = true;
+                setTimeout(checkMatch, 1000);
+            }
+        }
+        function checkMatch() {
+            if (firstImg.id === secondImg.id) {
+                firstImg.onclick = null;
+        secondImg.onclick = null;
+          matchedCount += 2;
+            }
+            else {
+                firstImg.src = "memory Game/Moon.gif";
+                secondImg.src = "memory Game/Moon.gif";
+            }
+            firstImg = null;
+            secondImg = null;
+            lock = false;
+            if (matchedCount === imgs.length) {
+        setTimeout(() => {
+            alert("You Win");
+        }, 100);
+    }
+        }
+    </script>
+</body>
+
+</html>

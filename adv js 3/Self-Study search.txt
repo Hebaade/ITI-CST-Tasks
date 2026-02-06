@@ -1,0 +1,31 @@
+Object.create():
+1-static method creates a new object, using an existing object as the prototype of the newly created object.
+2-Parameters:
+   proto:The object which should be the prototype of the newly-created object.
+   propertiesObject (Optional):If specified and not undefined, an object whose enumerable own properties specify property descriptors to be added to the newly-created object, with the corresponding property names.
+                               These properties correspond to the second argument of Object.defineProperties().
+3-Return value:A new object with the specified prototype object and properties.
+4-Exceptions:TypeError-->Thrown if proto is neither null nor an Object.
+
+
+Object.freeze():
+1-static method freezes an object. Freezing an object prevents extensions and makes existing properties non-writable and non-configurable.
+  A frozen object can no longer be changed: new properties cannot be added, existing properties cannot be removed, their enumerability, configurability, writability, or value cannot be changed, and the object's prototype cannot be re-assigned.
+2-Freezing an object is the highest integrity level that JavaScript provides.
+3-Parameters:obj-->The object to freeze.
+4-Return value:The object that was passed to the function.
+
+
+Object.seal():
+1- static method seals an object. Sealing an object prevents extensions and makes existing properties non-configurable.
+ A sealed object has a fixed set of properties: new properties cannot be added, existing properties cannot be removed, their enumerability and configurability cannot be changed, and its prototype cannot be re-assigned. 
+ Values of existing properties can still be changed as long as they are writable.
+2-Parameters:obj-->The object which should be sealed.
+3-Return value:The object being sealed
+4-allows modifying existing writable values
+
+
+How to make an object immutable?
+1-Using Object.freeze():creates a shallow immutability (nested objects can still be modified)
+2- Using property descriptors:writable: false,configurable: false-->allows fine-grained control over individual properties
+3-Deep immutability (recursive freezing):ensures that all inner objects are also frozen

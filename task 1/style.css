@@ -1,0 +1,102 @@
+body {
+    background-color: lightpink;
+}
+
+.center,
+.header {
+    text-align: center;
+}
+
+#fontChang {
+    font-size: 13px;
+}
+
+#next {
+    text-align: right;
+}
+
+#diffColor {
+    color: red;
+}
+
+#gif {
+    text-align: center;
+}
+.tableBG{
+    background-color: lightblue;
+}
+.regH1{
+    text-decoration: underline;
+    text-align: center;
+}
+table ,tr,td{
+    border: 3px solid rgb(103, 99, 99);
+}
+table{
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+}
+input[type="text"],select, input[type="email"], input[type="password"], input[type="date"],textarea{
+    width: 95%;
+    padding: 5px ;
+    margin: 12px auto;
+}
+.intrbox{
+    text-align: center;
+}
+.intrbox span{
+margin: 20px;
+    font-size: 20px;
+}
+.texttr{
+    text-align: center;
+    text-decoration: underline;
+    padding: 15px;
+}
+textarea{
+    resize: none;
+}
+.btns{
+    text-align: center;
+    margin: 15px;;
+}
+.btns input[type="submit"], .btns input[type="reset"]{
+    width: 100px;
+    padding: 8px;
+    margin: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.textdiv{
+    text-align: center;
+}
+.rm td{
+    margin: 25px;
+}
+.rmb1 td,
+.rmb td,.rm td,.rmb,.rmb1{
+    border: none;
+}
+
+.logbtn {
+    text-align: center;
+}
+.logbtn input[type="submit"] {
+    width: 100px;
+    padding: 8px;
+    margin: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.login {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid gray;
+    border-radius: 10px;
+
+}
+.login label{
+    font-weight: bold;
+}

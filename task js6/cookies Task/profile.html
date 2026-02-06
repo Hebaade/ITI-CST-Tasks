@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <script src="cookie.js"></script>
+</head>
+<body>
+
+<img id="profilePic" width="300">
+<span id="welcome"></span>
+<span id="visits"></span>
+
+<script>
+if (!hasCookie("username")) {
+    location.assign("register.html");
+}
+
+let name = getCookie("username");
+let color = getCookie("color");
+let gender = getCookie("gender"); 
+let visitKey = "visits_" + name;
+let visits = Number(getCookie(visitKey));
+if (isNaN(visits)) {
+    visits = 0;
+}
+
+visits++;
+setCookie(visitKey, visits);
+document.getElementById("welcome").innerHTML =
+    `Welcome <span style="color:${color}">${name}</span>`;
+
+document.getElementById("visits").innerHTML =
+    `You have visited this site <span style="color:${color}">${visits}</span> times`;
+
+document.getElementById("profilePic").src = gender;
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="typing()">
+    <h1 id="demo" ></h1>
+    <script>
+       var i = 0;
+var txt = 'hello user jhfehbkf fhfdj '; 
+var speed = 50; 
+
+function typing() {
+  if (i < txt.length) {
+    document.getElementById("demo").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typing, speed);
+  }
+}
+    </script>
+</body>
+</html>

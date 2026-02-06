@@ -1,0 +1,55 @@
+<html>
+
+<head>
+    <style>
+        .center {
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="center">
+        <div id="header">
+
+            <img src="dom.jpg" alt="hello..it rains over here:)"id="oldImg" />
+        </div>
+        <div id="navigation">
+            <ul id="nav">
+                <li id="li"><strong>Memo</strong></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">Photos</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Clients</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <script>
+        //click on Memo word to apply the changes
+let center=document.getElementsByClassName('center')[0];
+let header=document.getElementById('header')
+let li=document.getElementById('li')
+console.log(center);
+li.addEventListener('click',function(e){
+    e.preventDefault();
+header.style.textAlign='right'
+let newImg=document.createElement('img')
+newImg.src='dom.jpg'
+console.log(newImg);
+newImg.style.textAlign='left'
+let imgCont=document.createElement('div')
+imgCont.style.textAlign='left'
+center.append(imgCont)
+imgCont.appendChild(newImg)
+})
+
+
+    </script>
+</body>
+
+
+
+</html>

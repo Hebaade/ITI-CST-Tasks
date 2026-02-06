@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        document.addEventListener("keydown",function(e){
+            console.log("keydown :"+e.code);
+            console.log("keydown :"+e.key);
+
+             if (e.ctrlKey && e.key === "u") {
+               e.preventDefault();
+              alert("Ctrl + u is disabled--->You cant view Source Code using it");
+    }
+        })
+        
+               document.addEventListener("keypress",function(e){
+            console.log("keypress :"+e.code);
+            console.log("keypress :"+e.key);
+   
+        })
+    </script>
+</body>
+</html>
+<!--keyPress:
+1-is Deprecated
+2-Though some browsers might still support it,
+ it may have already been removed from the relevant web standards
+ 3-event is fired when a letter, number, punctuation,
+  or symbol key is pressed, or else when the Enter key is pressed — including when the Enter key is pressed in combination with the Shift key or Ctrl key.
+   Otherwise, when a modifier key such as the Alt, Shift, Ctrl, Meta, Esc, or Option key is pressed in isolation, 
+ the keypress event is not fired.
+ أحرف فقط
+-->
+
+<!--keyDown:
+1-event is fired for all keys, regardless of whether they produce a character value.
+2-The keydown and keyup events provide a code indicating which key is pressed,
+while keypress indicates which character was entered.
+For example, a lowercase "a" will be reported as 65 by keydown and keyup,
+but as 97 by keypress.
+An uppercase "A" is reported as 65 by all events.
+أي زر
+-->
+<!--
+Physical Key: مكان المفتاح في الكيبورد و ثابت مش بيتغر بتغير اللغه
+=>event.code
+Printed Character:بيعبر عن الحرف الناتج و بيتغير مع تغيير اللغه او زرار الشيفت
+=>event.key
+-->

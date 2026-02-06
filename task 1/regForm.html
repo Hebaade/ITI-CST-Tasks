@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body class="tableBG">
+    <h1 class="regH1">Registration Form</h1>
+    <table>
+        <form action="https://formkeep.com/f/099cc82d165e" accept-charset="UTF-8" enctype="multipart/form-data"
+            method="POST">
+            <tr>
+                <td><label for="firstName">First Name:</label></td>
+                <td colspan="3"><input type="text" placeholder="enter your firstname" name="firstName" required
+                        id="firstName"></td>
+            </tr>
+            <tr>
+                <td><label for="lastName">Last Name:</label></td>
+                <td colspan="3"><input type="text" name="lastName" placeholder="enter your lastname" required
+                        id="lastName"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td colspan="3"><input type="email" name="email" id="email" placeholder="enter email"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password:</label></td>
+                <td colspan="3"><input type="password" name="password" id="password" placeholder="enter password"></td>
+            </tr>
+            <tr>
+                <td rowspan="2">
+                    <label>Gender:</label>
+                </td>
+                <td colspan="2">
+                    <input type="radio" name="gender" value="male" id="male">
+                    <label for="male">Male</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="radio" name="gender" value="female" id="female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td colspan="2">
+                    <select name="country" id="country">
+                        <optgroup label="Africa">
+                            <option value="egypt">Egypt</option>
+                            <option value="Sudan">Sudan</option>
+                            <option value="Moroco">Moroco</option>
+                        </optgroup>
+                        <optgroup label="Asia" disabled>
+                            <option value="KSA">KSA</option>
+                            <option value="UAE">UAE</option>
+                            <option value="Kuwait">Kuwait</option>
+                        </optgroup>
+                        <optgroup label="Europe">
+                            <option value="Germany">Germany</option>
+                            <option value="Italy">Italy</option>
+                            <option value="France">France</option>
+                        </optgroup>
+                    </select>
+            </tr>
+            <tr>
+                <td><label for="birthday">Birthday:</label></td>
+                <td colspan="2"><input type="date" name="birthday" id="birthday"></td>
+            </tr>
+            <tr>
+                <th colspan="3" class="texttr">Interests</th>
+            </tr>
+            <tr class="rmb1">
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="sport">
+                    <label for="sport">Sport</label>
+                </td>
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="music">
+                    <label for="music">Music</label>
+                </td>
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="movies">
+                    <label for="movies">Movies</label>
+                </td>
+            </tr>
+            <tr class="rmb">
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="reading">
+                    <label for="reading">Reading</label>
+                </td>
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="shopping">
+                    <label for="shopping">Shopping</label>
+                </td>
+                <td class="rm">
+                    <input type="checkbox" name="interests" id="fashion">
+                    <label for="fashion">Fashion</label>
+                </td>
+            </tr>
+
+
+            <tr>
+                <th colspan="3" class="texttr"><label for="bio">bio</label></th>
+            </tr>
+            <tr>
+                <td colspan="3" class="textdiv"><textarea name="bio" id="bio" cols="30" rows="5"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="3" class="btns">
+                    <input type="submit" value="Register..">
+                    <input type="reset" value="Clear..">
+                </td>
+            </tr>
+        </form>
+    </table>
+</body>
+
+</html>

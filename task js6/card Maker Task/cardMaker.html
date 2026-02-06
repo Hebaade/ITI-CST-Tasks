@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Generator</title>
+    <style>
+        body {
+            text-align: center;
+            background:  #ffe4b5;
+        }
+        img {
+            width: 120px;
+            height: 120px;
+            margin: 10px;
+        }
+        textarea {
+            width: 300px;
+            height: 100px;
+            resize: none;
+        }
+        h2{
+            color: rgb(112, 206, 112);
+                 background:  #e0beaa;
+                 padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Generate Get Well Soon Card</h2>
+
+<!-- cards -->
+<label>
+    <input type="radio" name="card" value="CardMaker/gws3.jpg">
+    <img src="CardMaker/gws3.jpg">
+</label>
+
+<label>
+    <input type="radio" name="card" value="CardMaker/gws.jpg">
+    <img src="CardMaker/gws.jpg">
+</label>
+
+<label>
+    <input type="radio" name="card" value="CardMaker/gws2.jpg">
+    <img src="CardMaker/gws2.jpg">
+</label>
+<br>
+<label>
+    <input type="radio" name="card" value="CardMaker/gwsf.jpg">
+    <img src="CardMaker/gwsf.jpg">
+</label>
+<label>
+    <input type="radio" name="card" value="CardMaker/gwsf2.jpg">
+    <img src="CardMaker/gwsf2.jpg">
+</label>
+<label>
+    <input type="radio" name="card" value="CardMaker/gwsf3.jpg">
+    <img src="CardMaker/gwsf3.jpg">
+</label>
+
+<br><br>
+
+<h3>Personal Message</h3>
+<textarea id="msg"></textarea>
+<br><br>
+
+<button onclick="generateCard()">Generate</button>
+
+<script src="card.js"></script>
+
+</body>
+</html>

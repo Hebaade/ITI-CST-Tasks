@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Moving Pictures</title>
+    <style>
+        img {
+            position: absolute;
+            width: 100px;
+        }
+        button {
+            margin-top: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<img src="movingPic/icon1.gif" id="leftImg">
+<img src="movingPic/TOP.JPG" id="topImg">
+<img src="movingPic/icon2.gif" id="rightImg">
+
+<br>
+<button onclick="stop()">Stop</button>
+<button onclick="go()">Start</button>
+<p id="leftImgPlc"></p>
+<p id="rightImgPlc"></p>
+<p id="topImgPlc"></p>
+<script>
+    let leftImg = document.getElementById("leftImg");
+    let rightImg = document.getElementById("rightImg");
+    let topImg = document.getElementById("topImg");
+let leftImgPlc=document.getElementById('leftImgPlc')
+let rightImgPlc=document.getElementById('rightImgPlc')
+let topImgPlc=document.getElementById('topImgPlc')
+    let leftPos = 0;
+    let rightPos = window.innerWidth - 100;
+    let topPos = 0;
+
+    let leftDir = 1;
+    let rightDir = -1;
+    let topDir = 1;
+
+    leftImg.style.top = "150px";
+    rightImg.style.top = "150px";
+topImg.style.left = (window.innerWidth / 2 - 50) + "px";
+
+    let interval_id = null;
+
+    function move() {
+        interval_id = setInterval(() => {
+
+            leftPos += 5 * leftDir;
+            if (leftPos <= 0 || leftPos >= window.innerWidth - 100) {
+                leftDir *= -1;
+            }
+            leftImg.style.left = leftPos + "px";
+            leftImgPlc.innerText='<img src=\"movingPic/icon1.gif\" left= '+leftPos+"/>"
+            leftImgPlc.style.color="blue"
+            rightPos += 5 * rightDir;
+            if (rightPos <= 0 || rightPos >= window.innerWidth - 100) {
+                rightDir *= -1;
+            }
+            rightImg.style.left = rightPos + "px";
+             rightImgPlc.innerText='<img src=\"movingPic/icon2.gif\" left= '+rightPos+"/>"
+             rightImgPlc.style.color="blue"
+            topPos += 5 * topDir;
+            if (topPos <= 0 || topPos >= window.innerHeight - 100) {
+                topDir *= -1;
+            }
+            topImg.style.top = topPos + "px";
+             topImgPlc.innerText='<img src=\"movingPic/Top.gif\" top= '+topPos+"/>"
+             topImgPlc.style.color="blue"
+
+
+        }, 50);
+    }
+
+    function stop() {
+        clearInterval(interval_id);
+        interval_id = null;
+    }
+
+    function go() {
+        if (interval_id === null) {
+            move();
+        }
+    }
+    move();
+</script>
+
+</body>
+</html>
